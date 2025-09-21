@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="styles.css">
+    <title>Mcbride Obwoge - Full Stack Software Engineer</title>
+    
+</head>
+<body>
+    <div class="app">
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <span class="logo" onclick="showScreen('home')">Blacspot</span>
+                <ul class="nav-links">
+                    <li><span class="nav-link active" data-screen="home" onclick="showScreen('home')">Home</span></li>
+                    <li><span class="nav-link" data-screen="about" onclick="showScreen('about')">About</span></li>
+                    <li><span class="nav-link" data-screen="projects" onclick="showScreen('projects')">Projects</span></li>
+                    <li><span class="nav-link" data-screen="contact" onclick="showScreen('contact')">Contact</span></li>
+                </ul>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <!-- Home Screen -->
+            <div class="screen" id="home-screen">
+                <div class="container">
+                    <div class="hero">
+                        <h1>Mcbride Obwoge</h1>
+                        <p>Full Stack Software Engineer</p>
+                        <span class="cta-button" onclick="showScreen('about')">View My Work</span>
+                        
+                        <div class="tech-stack">
+                            <h3>Technologies I Love</h3>
+                            <div class="tech-grid">
+                                <div class="tech-item">
+                                    <h4>React</h4>
+                                    <p>Frontend</p>
+                                </div>
+                                <div class="tech-item">
+                                    <h4>Node.js</h4>
+                                    <p>Backend</p>
+                                </div>
+                                <div class="tech-item">
+                                    <h4>Python</h4>
+                                    <p>AI/ML</p>
+                                </div>
+                                <div class="tech-item">
+                                    <h4>Dart/Flutter</h4>
+                                    <p>Mobile dev</p>
+                                </div>
+                                <div class="tech-item">
+                                    <h4>Kotlin</h4>
+                                    <p>Mobile dev</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- About Screen -->
+            <div class="screen hidden" id="about-screen">
+                <div class="container">
+                    <div class="about-container">
+                        <div class="about-grid">
+                            <div class="profile-section">
+                                <div class="profile-image">MO</div>
+                            </div>
+                            <div class="content-section">
+                                <h2>About Me</h2>
+                                <p>
+                                    I'm a passionate full-stack software engineer with experience 
+                                    building scalable applications and solving complex technical challenges.
+                                </p>
+                                <p>
+                                    My journey in software development started with a curiosity about how things work 
+                                    under the hood, and has evolved into a deep love for creating elegant solutions 
+                                    that make a real impact.
+                                </p>
+                                <p>
+                                    When I'm not coding, you'll find me contributing to open source projects, 
+                                    or exploring the latest in AI and machine learning.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="skills-section">
+                            <h3>Core Skills</h3>
+                            <div class="skills-grid">
+                                <div class="skill-bar react" id="skill-react">
+                                    <div class="skill-content">React & Frontend</div>
+                                </div>
+                                <div class="skill-bar node" id="skill-node">
+                                    <div class="skill-content">Node.js & Backend</div>
+                                </div>
+                                <div class="skill-bar python" id="skill-python">
+                                    <div class="skill-content">Python & AI/ML</div>
+                                </div>
+                                <div class="skill-bar mobile" id="skill-mobile">
+                                    <div class="skill-content">Flutter/Kotlin & Mobile dev</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projects Screen -->
+            <div class="screen hidden" id="projects-screen">
+                <div class="container">
+                    <div class="projects-header">
+                        <h2>Featured Projects</h2>
+                        <p>Here are some of my recent works that showcase my skills and passion</p>
+                    </div>
+                    
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <div class="project-image">🛒</div>
+                            <div class="project-content">
+                                <h3>QR code generator</h3>
+                                <p>Built a web application that generates qr codes for each word inputted into the application.</p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">Html</span>
+                                    <span class="tech-tag">Css</span>
+                                    <span class="tech-tag">Javascript</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="#" class="project-link primary">Live Demo</a>
+                                    <a href="#" class="project-link secondary">GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-image">🤖</div>
+                            <div class="project-content">
+                                <h3>Maize Chatbot</h3>
+                                <p>ML model that querries data based on pdfs fed to it to guide farmers on planting techniques and crop management.</p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">React</span>
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">TensorFlow</span>
+                                    <span class="tech-tag">MongoDB</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="#" class="project-link primary">Live Demo</a>
+                                    <a href="#" class="project-link secondary">GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-image">💬</div>
+                            <div class="project-content">
+                                <h3>Real-time Chat App</h3>
+                                <p>Scalable chat application with WebSocket connections, file sharing, and end-to-end encryption.</p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">React</span>
+                                    <span class="tech-tag">Socket.io</span>
+                                    <span class="tech-tag">Redis</span>
+                                    <span class="tech-tag">AWS</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="#" class="project-link primary">Live Demo</a>
+                                    <a href="#" class="project-link secondary">GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Screen -->
+            <div class="screen hidden" id="contact-screen">
+                <div class="container">
+                    <div class="contact-container">
+                        <div class="contact-info">
+                            <h2>Let's Connect</h2>
+                            <p>
+                                I'm always interested in hearing about new opportunities and exciting projects. 
+                                Whether you have a question or just want to say hi, feel free to reach out!
+                            </p>
+                            
+                            <div class="contact-methods">
+                                <div class="contact-method">
+                                    <div class="icon">📧</div>
+                                    <div class="details">
+                                        <h4>Email</h4>
+                                        <p>obwogemcbride73@gmail.com</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-method">
+                                    <div class="icon">💼</div>
+                                    <div class="details">
+                                        <h4>LinkedIn</h4>
+                                        <p>https://www.linkedin.com/in/mcbride-obwoge</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-method">
+                                    <div class="icon">🐙</div>
+                                    <div class="details">
+                                        <h4>GitHub</h4>
+                                        <p>https://github.com/Blacspot</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-method">
+                                    <div class="icon">📍</div>
+                                    <div class="details">
+                                        <h4>Location</h4>
+                                        <p>Nairobi, Kenya</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-form">
+                            <h3>Send Message</h3>
+                            <form id="contact-form">
+                                <div class="form-group">
+                                    <label for="name">Name</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea id="message" name="message" placeholder="Tell me about your project or just say hello..." required></textarea>
+                                </div>
+                                
+                                <button type="submit" class="submit-button">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        let currentScreen = 'home';
+
+        // Handle scroll effects
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Screen navigation
+        function showScreen(screenName) {
+            // Hide all screens
+            document.querySelectorAll('.screen').forEach(screen => {
+                screen.classList.add('hidden');
+            });
+            
+            // Show selected screen
+            document.getElementById(screenName + '-screen').classList.remove('hidden');
+            
+            // Update active nav link
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+            });
+            document.querySelector(`[data-screen="${screenName}"]`).classList.add('active');
+            
+            currentScreen = screenName;
+            
+            // Trigger skill bar animations when about screen is shown
+            if (screenName === 'about') {
+                setTimeout(() => {
+                    document.querySelectorAll('.skill-bar').forEach(bar => {
+                        bar.classList.add('animated');
+                    });
+                }, 300);
+            }
+        }
+
+        // Contact form handling
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            
+            if (name && email && message) {
+                alert('Thank you for your message! I\'ll get back to you soon.');
+                this.reset();
+            } else {
+                alert('Please fill in all fields.');
+            }
+        });
+
+        // Intersection Observer for skill bars (when scrolling within about section)
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && currentScreen === 'about') {
+                    entry.target.classList.add('animated');
+                }
+            });
+        }, observerOptions);
+
+        // Observe skill bars when DOM is loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.skill-bar').forEach(bar => {
+                observer.observe(bar);
+            });
+        });
+
+        // Add some interactive effects
+        document.querySelectorAll('.tech-item').forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px) scale(1.05)';
+            });
+            
+            item.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Add hover effects to contact methods
+        document.querySelectorAll('.contact-method').forEach(method => {
+            method.addEventListener('click', function() {
+                const details = this.querySelector('.details p').textContent;
+                if (details.includes('@')) {
+                    window.location.href = `mailto:${details}`;
+                } else if (details.includes('http')) {
+                    window.open(details, '_blank');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
